@@ -22,6 +22,8 @@ Load [references/frameworks-catalog.md](references/frameworks-catalog.md) for bu
 | Which micro-segments actually grow? | **Granularity of Growth** | De-averaged segment matrix / bubble chart |
 | Why do customers switch or stay? | **Jobs-to-be-Done (JTBD)** | Trigger → Functional/Emotional Job → Switching Barrier |
 | Is the market & plan realistic? | **Commercial Due Diligence (CDD)** | 4-pillar scorecard (Market · Moat · Customer · Plan) |
+| How big is the real addressable prize? | **TAM / SAM / SOM (Bottom-Up)** | 3-tier nested funnel/bars (*TAM → SAM → SOM*) + bottom-up SOM formula |
+| Who do we win & how do we position? | **STP (Needs-Based)** | 3-stage `S → T → P` flow (with *"Not Targeting"*) or Logo 2×2 Map |
 | What trade-offs define our strategy? | **Playing to Win (Choice Cascade)** | 5-step vertical/chevron cascade + explicit *"Not Doing"* list |
 | Can competitors copy this in 6 mo? | **Hamilton Helmer's 7 Powers** | Benefit × Barrier moat check (1–2 dominant powers) |
 | How do we escape a price war? | **Blue Ocean ERRC Grid** | Crisp 4-quadrant grid (*Eliminate · Reduce · Raise · Create*) |

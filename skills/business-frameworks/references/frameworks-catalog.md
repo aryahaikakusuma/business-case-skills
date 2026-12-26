@@ -53,6 +53,24 @@ Curated catalog of high-signal analytical and strategic frameworks actively used
 - **How to build:** Audit 4 pillars forward-looking: (1) **Market Sizing & Tailwinds**, (2) **Competitive Position & Moat**, (3) **Customer Willingness-to-Pay & Retention**, (4) **Forecast Realism**.
 - **Visual form:** 4-column executive scorecard with clear Pass / Risk / Watch indicators.
 
+### 2.5 TAM / SAM / SOM (Bottom-Up Market Sizing)
+- **Use for:** Sizing a new market, segment pivot, or 1–3 year revenue ceiling with investor and judge credibility.
+- **How to build (Bottom-Up First, Top-Down Sanity Check):**
+  - **TAM (Total Addressable Market):** Total annual spend if 100% of relevant demand were captured (`Target Universe × Annual Spend`).
+  - **SAM (Serviceable Available Market):** Portion reachable within actual geography, regulation, pricing tier, and product scope.
+  - **SOM (Serviceable Obtainable Market):** Realistic 1–3 year capture grounded in **bottom-up capacity & channel conversion** (`Reachable Partners/Users × Conversion % × Unit Revenue`)—**never** an arbitrary *"we'll capture 1% of TAM."*
+- **Visual form:** 3-tier nested funnel, concentric rings, or stepped horizontal bars (`TAM → SAM → SOM`) paired with the explicit bottom-up formula beside SOM.
+- **Skip when:** Analyzing pure internal cost-cutting or operational efficiency with no market-sizing question.
+
+### 2.6 STP (Needs-Based Segmentation · Targeting · Positioning)
+- **Use for:** Defining exactly which customer segment(s) to win, who to ignore, and how to anchor brand/product differentiation in GTM or relaunch cases.
+- **How to build (Consulting-Grade — Never Lazy Demographics):**
+  - **S (Behavior & Economics Segmentation):** Split the market by **spending power, trigger moment, channel behavior, or profit pool** (pair with *JTBD* and *Granularity of Growth*)—never generic *"Age 18–35, urban, middle-upper class."*
+  - **T (Priority + Explicit Exclusion):** Name **`P1` (Primary Target)**, **`P2` (Secondary)**, and **who you are deliberately NOT targeting** right now.
+  - **P (Proof-Backed Positioning):** `For [Target], [Brand] delivers [Unique Wedge], proven by [Unfair Asset]`—backed by real product or brand proof.
+- **Visual form:** Clean 3-column `S → T → P` flow (with a compact *"Not Targeting"* tag) paired with a **Logo-Plotted 2×2 Positioning Map**.
+- **Skip when:** Solving a purely internal supply-chain, M&A integration, or cost-restructuring problem.
+
 ---
 
 ## 3. Strategic Choice & Defensible Moats
